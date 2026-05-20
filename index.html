@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💗 我爱你 - 专属表白</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景装饰 -->
+    <div class="background">
+        <div class="stars" id="stars"></div>
+        <div class="hearts-floating" id="heartsFloating"></div>
+        <div class="meteors" id="meteors"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 顶部标题 -->
+        <div class="title-container">
+            <h1 class="main-title">我爱你</h1>
+            <p class="sub-title">从遇见你的那一刻起</p>
+        </div>
+
+        <!-- 爱心主体 -->
+        <div class="heart-wrapper" id="heartWrapper">
+            <div class="heart" id="heart">
+                <div class="heart-inner"></div>
+                <div class="heart-shine"></div>
+            </div>
+            <div class="heart-pulse"></div>
+            <div class="heart-pulse-delay"></div>
+        </div>
+
+        <!-- 表白文字区域 -->
+        <div class="message-container" id="messageContainer">
+            <div class="message-card">
+                <p class="message-line line-1">亲爱的宝贝</p>
+                <p class="message-line line-2">遇见你是我生命中最美的意外</p>
+                <p class="message-line line-3">每一个想你的夜晚</p>
+                <p class="message-line line-4">星星都在为我们祝福</p>
+                <p class="message-line line-5">愿我们的爱情</p>
+                <p class="message-line line-6">像这颗心一样</p>
+                <p class="message-line line-7">永远炽热 永不褪色</p>
+                <p class="message-line line-8">我想和你一起</p>
+                <p class="message-line line-9">走过每一个春夏秋冬</p>
+                <p class="message-line line-10">我爱你 ❤️</p>
+            </div>
+        </div>
+
+        <!-- 隐藏的惊喜信息 -->
+        <div class="surprise-container" id="surpriseContainer">
+            <div class="surprise-card">
+                <h2 class="surprise-title">💌 专属秘密</h2>
+                <p class="surprise-message">还记得我们第一次相遇的那天吗？</p>
+                <p class="surprise-message">你穿着白色的连衣裙</p>
+                <p class="surprise-message">阳光洒在你的脸上</p>
+                <p class="surprise-message">那一刻我就知道</p>
+                <p class="surprise-message">你就是我要找的人</p>
+                <p class="surprise-signature">永远爱你的人</p>
+            </div>
+        </div>
+
+        <!-- 交互按钮 -->
+        <div class="action-buttons">
+            <button class="btn btn-primary" id="revealBtn">点击爱心查看惊喜</button>
+            <button class="btn btn-secondary" id="musicBtn">🎵 播放音乐</button>
+        </div>
+
+        <!-- 底部日期 -->
+        <div class="footer">
+            <p>💕 Forever Love 💕</p>
+        </div>
+    </div>
+
+    <!-- 音乐播放器 -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://music.163.com/song/media/outer/url?id=169910.mp3" type="audio/mpeg">
+        <source src="西海情歌.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
